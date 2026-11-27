@@ -1,18 +1,254 @@
-Luis Guillén Tu Coach
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Luis Guillén Tu Coach</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Arial, sans-serif;
+line-height:1.6;
+background:#f8f9fa;
+color:#333;
+}
+
+header{
+background:#1E3A5F;
+color:white;
+padding:20px 50px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+header nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+font-weight:bold;
+}
+
+.hero{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:80px 10%;
+background:white;
+flex-wrap:wrap;
+}
+
+.hero-text{
+flex:1;
+min-width:300px;
+}
+
+.hero-text h1{
+font-size:3rem;
+color:#1E3A5F;
+margin-bottom:20px;
+}
+
+.hero-text p{
+font-size:1.2rem;
+margin-bottom:30px;
+}
+
+.hero-image{
+flex:1;
+text-align:center;
+}
+
+.hero-image img{
+width:350px;
+max-width:100%;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,.2);
+}
+
+.btn{
+display:inline-block;
+padding:15px 25px;
+background:#2BA7A0;
+color:white;
+text-decoration:none;
+border-radius:8px;
+margin-right:10px;
+font-weight:bold;
+}
+
+section{
+padding:70px 10%;
+}
+
+.section-title{
+text-align:center;
+font-size:2rem;
+margin-bottom:40px;
+color:#1E3A5F;
+}
+
+.card-container{
+display:flex;
+gap:25px;
+flex-wrap:wrap;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 4px 15px rgba(0,0,0,.08);
+flex:1;
+min-width:300px;
+}
+
+.card h3{
+color:#1E3A5F;
+margin-bottom:15px;
+}
+
+.about{
+background:white;
+}
+
+.contact{
+background:#1E3A5F;
+color:white;
+text-align:center;
+}
+
+.contact a{
+color:#D4A756;
+text-decoration:none;
+}
+
+footer{
+background:#0f2238;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px 20px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+box-shadow:0 5px 15px rgba(0,0,0,.3);
+}
+
+@media(max-width:768px){
+
+.hero{
+flex-direction:column;
+text-align:center;
+}
+
+.hero-text h1{
+font-size:2rem;
+}
+
+header{
+flex-direction:column;
+}
+
+header nav{
+margin-top:15px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h2>LuisGuillenTuCoach</h2>
+
+<nav>
+<a href="#sobre">Sobre Luis</a>
+<a href="#reinventate">Programa 50+</a>
+<a href="#familias">Familias</a>
+<a href="#contacto">Contacto</a>
+</nav>
+</header>
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>
 Ayudando a personas y familias a navegar las transiciones más importantes de la vida.
+</h1>
+
+<p>
+Acompaño a personas mayores de 50 años y a familias LGBTQ+ a desarrollar claridad, propósito y bienestar emocional.
+</p>
+
+<a class="btn" href="#contacto">
 Agenda una Consulta
-Sobre Luis
-Coach de Vida certificado con más de 30 años de experiencia profesional, especializado en inteligencia emocional, mindfulness, desarrollo personal y acompañamiento en procesos de transformación.
+</a>
 
+</div>
+
+<div class="hero-image">
+<img src="luis-guillen.jpg.jpg" alt="Luis Guillén">
+</div>
+
+</section>
+
+<section id="sobre" class="about">
+
+<h2 class="section-title">Hola, soy Luis Guillén</h2>
+
+<p style="text-align:center;max-width:900px;margin:auto;">
+Coach de Vida certificado con más de 30 años de experiencia profesional. Especializado en inteligencia emocional, mindfulness, crecimiento personal y acompañamiento en procesos de transformación personal y familiar.
+</p>
+
+</section>
+
+<section id="reinventate">
+
+<h2 class="section-title">
 Coaching para Reinventarse después de los 50
-Descubre propósito, confianza y nuevos proyectos para la mejor etapa de tu vida.
+</h2>
 
+<div class="card">
+
+<h3>Tu próxima etapa puede ser la mejor de tu vida</h3>
+
+<p>
+Este programa está diseñado para ayudarte a descubrir propósito, recuperar motivación, reinventarte profesionalmente y construir nuevos proyectos de vida con claridad y confianza.
+</p>
+
+</div>
+
+</section>
+
+<section id="familias">
+
+<h2 class="section-title">
 Familias que Acompañan
-Coaching para padres y familias LGBTQ+ basado en respeto, comprensión y evidencia.
+</h2>
 
-Contacto
-Email: LuisGuillen.TuCoach@gmail.com
+<div class="card">
 
-WhatsApp: +1 703-786-9152
+<h3>Coaching para Padres y Familias LGBTQ+</h3>
 
-Virginia, USA | Lima, Perú
+<p>
+Un espacio
